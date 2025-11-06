@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bolakale Raji — Data & BI Analyst</title>
+  <meta name="description" content="Data & BI Analyst specialising in KPI design, Power BI/Tableau dashboards, and data products that improve growth and operational efficiency. Experience across HSCNI, Multiverse, BCG, and Concept Group." />
+  <meta name="color-scheme" content="light" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bolakale Raji — Data & BI Analyst" />
+  <meta property="og:description" content="I build data products that uncover growth opportunities and optimise operational performance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://i.ibb.co/BRd4n3M/Screenshot-2025-11-01-at-14-26-27.png" />
+  <meta property="og:image:alt" content="Dashboard preview" />
+  <meta name="theme-color" content="#2563EB" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232563EB'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='34' font-family='ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial' fill='white'%3EBR%3C/text%3E%3C/svg%3E" />
+  <style>
+  :root {
+    --bg: #fefefe;
+    --surface: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --accent: #3b82f6;
+    --accent-700: #1d4ed8;
+    --gradient: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+    --radius: 20px;
+    --shadow: 0 10px 30px rgba(0,0,0,0.06);
+    --maxw: 1200px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; font-family: 'Inter', ui-sans-serif, system-ui;
+    color: var(--text); background: var(--bg);
+  }
+
+  header {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  padding: 10px 26px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.42);
+  backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255,255,255,0.35);
+  width: fit-content;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+}
+
+  .container { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
+
+  .nav { height: 70px; display: flex; justify-content: space-between; align-items: center; }
+
+  .brand { display: flex; align-items:center; gap: 10px; font-weight: 700; font-size: 18px; }
+  .brand-logo { width: 40px; height: 40px; border-radius: 14px; background: var(--gradient); color: #fff; display:flex; justify-content:center; align-items:center; font-weight:800; }
+
+  nav ul { list-style: none; display: flex; gap: 28px; padding: 0; margin: 0; }
+
+  .menu-btn { display:none; border:0; background:transparent; font-size: 28px; }
+  @media(max-width:900px){ nav ul{ display:none;} .menu-btn{display:block;} }
+
+  .hero { padding: 100px 0 60px; text-align: center; }
+  .hero h1 { font-size: clamp(32px, 6vw, 54px); margin-bottom: 18px; font-weight: 800; }
+  .hero p { max-width: 820px; margin: 0 auto; font-size: 18px; color: var(--muted); }
+
+  .chips { margin: 32px auto; display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+  .chip { padding:10px 16px; background: var(--surface); border-radius: 999px; border:1px solid #e2e8f0; font-size:14px; }
+
+  .actions { margin-top: 30px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .btn { padding:14px 22px; border-radius: 12px; font-weight:600; text-decoration:none; display:inline-flex; }
+  .btn.primary { background: var(--gradient); color:#fff; box-shadow: var(--shadow); }
+  .btn.primary:hover { opacity: 0.92; }
+  .btn.ghost { border:1px solid #cbd5e1; color:var(--text); background:#fff; }
+
+  section { padding:80px 0; }
+  .section-head { text-align:center; margin-bottom:40px; }
+  .section-head h2 { font-size:32px; font-weight:700; }
+  .section-head p { color: var(--muted); }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:30px; }
+  .card { background: var(--surface); border-radius: var(--radius); overflow:hidden; box-shadow: var(--shadow); transition:transform .25s;
+  }
+  .card:hover { transform: translateY(-6px); }
+  .card img { width:100%; height:240px; object-fit:cover; }
+  .card-body { padding:24px; }
+  .card h3 { margin-top:0; margin-bottom:10px; font-size:20px; font-weight:600; }
+  .meta { color: var(--muted); font-size:14px; margin-bottom:12px; }
+
+  .resume, .about aside { background: var(--surface); border-radius: var(--radius); padding:30px; box-shadow: var(--shadow); }
+
+  footer { text-align:center; padding:40px 0; margin-top:40px; color:var(--muted); }
+.mobile-menu{position:fixed; top:78px; left:50%; transform:translateX(-50%); width:90%; max-width:640px; background:rgba(255,255,255,0.6); backdrop-filter:blur(16px) saturate(180%); border:1px solid rgba(255,255,255,0.35); border-radius:16px; box-shadow:0 20px 40px rgba(0,0,0,0.08); display:none; overflow:hidden;}
+.mobile-menu.open{display:block;}
+.mobile-menu a{display:block; padding:14px 18px; border-top:1px solid rgba(0,0,0,0.05); color:#0f172a; text-decoration:none;}
+.mobile-menu a:first-child{border-top:0;}
+
+/* Modal (Light Overlay A) */
+.modal-bg{position:fixed; inset:0; display:none; align-items:center; justify-content:center; z-index:200; backdrop-filter:blur(12px) saturate(160%); background:rgba(255,255,255,0.25);} 
+.modal{width:min(1100px,90vw); max-height:90vh; overflow:auto; background:rgba(255,255,255,0.85); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.6); border-radius:22px; box-shadow:0 30px 60px rgba(0,0,0,0.12); padding:24px; animation:modalIn .24s ease;} 
+.modal img{width:100%; height:auto; border-radius:14px;}
+.modal h2{margin:14px 0 8px; font-size:22px;}
+.modal .desc{color:#475569;}
+.close-round{position:absolute; top:14px; right:14px; width:42px; height:42px; border-radius:999px; border:1px solid rgba(255,255,255,0.6); background:rgba(255,255,255,0.65); backdrop-filter:blur(8px); display:flex; align-items:center; justify-content:center; cursor:pointer; box-shadow:0 8px 24px rgba(0,0,0,0.12);} 
+.close-round:hover{background:rgba(255,255,255,0.9);} 
+@keyframes modalIn{from{opacity:0; transform:scale(.98);} to{opacity:1; transform:scale(1);} }
+</style>
+</head>
+<body>
+  <header role="banner">
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">BR</div>
+        <span>Bolakale Raji</span>
+      </div>
+      <nav aria-label="Primary">
+        <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#cv">CV</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#cv">CV</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">I build data products that uncover growth opportunities and optimise operational performance.</h1>
+        <p class="lead">Data & BI Analyst with 8+ years across Healthcare (HSCNI), EdTech (Multiverse), Consulting (BCG), and Commercial Operations (Concept Group). I turn complex data into clear, actionable insights that improve EBITDA, efficiency, and decision‑making.</p>
+
+        <div class="chips" aria-label="Key skills and tools">
+          <span class="chip">SQL</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">Tableau</span>
+          <span class="chip">Looker</span>
+          <span class="chip">Snowflake</span>
+          <span class="chip">Python (pandas)</span>
+          <span class="chip">Data Modelling</span>
+          <span class="chip">DAX</span>
+          <span class="chip">Power Query</span>
+          <span class="chip">KPI Design</span>
+          <span class="chip">Automation</span>
+          <span class="chip">Stakeholder Engagement</span>
+        </div>
+
+        <div class="actions">
+          <a class="btn primary" href="#portfolio">View Dashboards</a>
+          <a class="btn ghost" href="#cv">Download CV</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="alt" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="portfolio-title">Portfolio</h2>
+          <p class="muted">Impact‑focused case studies and dashboards</p>
+        </div>
+
+        <div class="grid" role="list">
+          <!-- Card 1 -->
+          <article class="card" role="listitem" onclick="openProject('HSCNI')">
+  <img src="https://i.ibb.co/BRd4n3M/Screenshot-2025-11-01-at-14-26-27.png" alt="HSCNI Operational Performance & KPI Dashboard screenshot" />
+  <div class="card-body">
+    <h3>HSCNI — Operational Performance & KPI Dashboard</h3>
+    <div class="meta">Power BI · SQL · DAX · Data Modelling</div>
+  </div>
+</article>
+
+          <!-- Card 2 -->
+          <article class="card" role="listitem" onclick="openProject('Multiverse')">
+  <img src="https://i.ibb.co/MxTG8X04/Screenshot-2025-10-29-at-14-30-17.png" alt="Multiverse Engagement & Growth Performance dashboard screenshot" />
+  <div class="card-body">
+    <h3>Multiverse — Engagement & Growth Performance Monitor</h3>
+    <div class="meta">Power BI / Tableau · SQL · Python · Snowflake</div>
+  </div>
+</article>
+
+          <!-- Card 3 -->
+          <article class="card" role="listitem" onclick="openProject('Concept')">
+  <img src="https://i.ibb.co/TGVWGSR/Screenshot-2025-11-01-at-12-01-16.png" alt="Concept Group Sales Pipeline & Territory Optimisation dashboard screenshot" />
+  <div class="card-body">
+    <h3>Concept Group — Sales Pipeline & Territory Optimisation</h3>
+    <div class="meta">Tableau · SQL · Data Cleaning · KPI Design</div>
+  </div>
+</article>
+
+          <!-- Card 4 -->
+          <article class="card" role="listitem" onclick="openProject('BCG')">
+  <img src="https://i.ibb.co/QFN3jWkC/Screenshot-2025-11-01-at-12-14-10.png" alt="BCG Executive KPI & Revenue Growth Tracker screenshot" />
+  <div class="card-body">
+    <h3>BCG — Executive KPI & Revenue Growth Tracker</h3>
+    <div class="meta">Tableau · SQL · ETL Automation · Data Modelling</div>
+  </div>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv" aria-labelledby="cv-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="cv-title">CV Snapshot</h2>
+          <a class="btn ghost" href="#" aria-label="Download CV">Download CV</a>
+        </div>
+        <div class="resume" role="region" aria-label="CV summary">
+          <h3>Professional Summary</h3>
+          <details><summary style="cursor:pointer;color:var(--accent);font-weight:600;">View Details</summary><p>Strategic and analytical Data/BI Analyst with extensive experience in data‑driven strategy, KPI design, and cross‑functional collaboration. Proven track record of building data products that enhance EBITDA, operational efficiency, and growth in regulated environments. Strong in SQL, Power BI, Tableau, Python, Looker, and Snowflake.</p>
+
+          <h3>Experience</h3>
+          <ul>
+            <li><strong>HSCNI — Data Analyst</strong> (Jan 2025 – Present): Lead operational analytics; develop KPI dashboards; drive process efficiency; mentor analysts; standardise analytical processes.</li>
+            <li><strong>Multiverse — Data Coach</strong> (Jan 2024 – Jan 2025): Built scalable reporting; defined KPIs; supported Sales/Operations; led strategic data reviews; mentored analysts and apprentices.</li>
+            <li><strong>Concept Group — Intelligence Analyst</strong> (Jan 2019 – Dec 2023): Owned sales analytics; pipeline health & conversion; territory optimisation; standardised data definitions; led small analyst team.</li>
+            <li><strong>Boston Consulting Group (BCG) — BI Analyst</strong> (Feb 2017 – Dec 2018): Executive dashboards; KPI tracking; automated reporting pipelines; decision support for senior leadership.</li>
+          </p></ul></details>
+
+          <h3>Education</h3>
+          <details><summary style="cursor:pointer;color:var(--accent);font-weight:600;">View Details</summary><p>MSc Analytics (Distinction), University of Hertfordshire (2023)</p>
+
+          <h3>Tools & Skills</h3>
+          <p>SQL · Python (pandas, NumPy) · Power BI · Tableau · Looker · Snowflake · Excel · Data Modelling · DAX · Power Query · JIRA · Stakeholder Engagement · Requirements Gathering · Agile · Data Management</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="alt" aria-labelledby="about-title">
+      <div class="container about">
+        <div>
+          <div class="section-head">
+            <h2 id="about-title">About</h2>
+            <p class="muted">Dublin, Ireland · Open to UK/EU · Remote/Hybrid</p>
+          </div>
+<img src="https://i.ibb.co/JRg6gZ5x/IMG-5579.jpg" alt="Bolakale Raji portrait" style="width:100%;max-width:360px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.08);margin:32px auto;display:block;object-fit:cover;"/>
+          <p>I’m Bolakale Raji — a Data & BI Analyst who bridges business questions and technical delivery. I partner with leadership and cross‑functional teams to define the right metrics, automate reporting, and translate data into clear, actionable insights. I’m comfortable operating in regulated environments and scaling data practices from first dashboard to enterprise standards.</p>
+          <p><strong>Domains:</strong> Healthcare · Financial Services · EdTech · Commercial/GTM</p>
+          <p><strong>What I’m great at:</strong></p>
+          <ul>
+            <li>Designing metrics that reflect how the business really runs</li>
+            <li>Building reliable data models & automated pipelines</li>
+            <li>Turning complex analysis into clear, executive‑level stories</li>
+            <li>Coaching teams to self‑serve and use data confidently</li>
+          </p></ul></details>
+        </div>
+        <aside class="resume">
+          <h3>Quick Info</h3>
+          <details><summary style="cursor:pointer;color:var(--accent);font-weight:600;">View Details</summary><p><strong>Email:</strong> <a href="mailto:Bolakaleraji@yahoo.com">Bolakaleraji@yahoo.com</a><br />
+             <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/bolakale-raji-ba266a13a">linkedin.com/in/bolakale-raji-ba266a13a</a><br />
+             <strong>Phone:</strong> +44 7494 843142</p>
+          <h4>Highlights</h4>
+          <ul>
+            <li>Executive communication & stakeholder management</li>
+            <li>Requirements → backlog → delivery</li>
+            <li>Documentation, QA, and UAT</li>
+          </p></ul></details>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="contact-title">Contact</h2>
+          <p class="muted">Let’s build something insightful</p>
+        </div>
+        <div class="resume">
+          <!-- Simple mailto form (works without backend). For a hosted form, swap action to Formspree or similar. -->
+          <form action="mailto:Bolakaleraji@yahoo.com" method="post" enctype="text/plain">
+            <label for="name">Name<span class="sr-only"> (required)</span></label>
+            <input id="name" name="name" type="text" required style="width:100%;padding:12px;border:1px solid #e5e7eb;border-radius:10px;margin:6px 0 14px;" />
+
+            <label for="email">Email<span class="sr-only"> (required)</span></label>
+            <input id="email" name="email" type="email" required style="width:100%;padding:12px;border:1px solid #e5e7eb;border-radius:10px;margin:6px 0 14px;" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" style="width:100%;padding:12px;border:1px solid #e5e7eb;border-radius:10px;margin:6px 0 18px;"></textarea>
+
+            <div class="actions">
+              <button class="btn primary" type="submit">Send</button>
+              <a class="btn ghost" href="mailto:Bolakaleraji@yahoo.com?subject=Portfolio%20Enquiry">Email directly</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  
+  <!-- Project Modal (Light Glass Overlay) -->
+  <div class="modal-bg" id="projectModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Project details">
+      <button class="close-round" onclick="closeProject()" aria-label="Close">✕</button>
+      <img id="modalImg" alt="Project image" />
+      <h2 id="modalTitle"></h2>
+      <div id="modalDesc" class="desc"></div>
+    </div>
+  </div>
+</main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      © <span id="year"></span> Bolakale Raji · Data & BI Analyst
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.querySelector('.menu-btn');
+    const menu = document.getElementById('mobileMenu');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const open = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    }
+
+    // Close mobile menu on link click
+    menu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('open');
+      btn?.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  // Project data + modal logic
+const projects = {
+  HSCNI: {
+    title: 'HSCNI — Operational Performance & KPI Dashboard',
+    img: 'https://i.ibb.co/BRd4n3M/Screenshot-2025-11-01-at-14-26-27.png',
+    desc: `
+      <p>Executive dashboard consolidating service throughput, wait times, and trend analysis with automated refresh for regional leadership.</p>
+      <ul>
+        <li>Reduced manual reporting by ~4 hrs/week via automated data flows</li>
+        <li>Surfaced bottlenecks; informed resource allocation and rota changes</li>
+        <li>Standardised KPI definitions for consistent board reporting</li>
+      </ul>`
+  },
+  Multiverse: {
+    title: 'Multiverse — Engagement & Growth Performance Monitor',
+    img: 'https://i.ibb.co/MxTG8X04/Screenshot-2025-10-29-at-14-30-17.png',
+    desc: `
+      <p>Multi-view reporting for cohort engagement, conversion, and pipeline health; KPI catalogue for cross-functional consistency.</p>
+      <ul>
+        <li>Enabled weekly exec reviews with consistent metrics</li>
+        <li>Identified early risk factors for learner withdrawal</li>
+        <li>Accelerated forecasting cycle and improved planning accuracy</li>
+      </ul>`
+  },
+  Concept: {
+    title: 'Concept Group — Sales Pipeline & Territory Optimisation',
+    img: 'https://i.ibb.co/TGVWGSR/Screenshot-2025-11-01-at-12-01-16.png',
+    desc: `
+      <p>Dashboards tracking lead-to-win funnel, rep productivity, and territory heatmaps; standardised definitions across GTM reporting.</p>
+      <ul>
+        <li>Informed sales coverage redesign and region focus</li>
+        <li>Improved conversion by addressing bottleneck stages</li>
+        <li>Created a single source of truth for GTM analytics</li>
+      </ul>`
+  },
+  BCG: {
+    title: 'BCG — Executive KPI & Revenue Growth Tracker',
+    img: 'https://i.ibb.co/QFN3jWkC/Screenshot-2025-11-01-at-12-14-10.png',
+    desc: `
+      <p>Automated pipeline and dashboards for revenue, utilisation, and performance trends; consistent, high-trust KPIs for leadership.</p>
+      <ul>
+        <li>Reduced time-to-insight for leadership reviews</li>
+        <li>Improved accuracy and adoption of KPI reporting</li>
+        <li>Enabled proactive performance interventions</li>
+      </ul>`
+  }
+};
+
+const modalBG = document.getElementById('projectModal');
+const modalImg = document.getElementById('modalImg');
+const modalTitle = document.getElementById('modalTitle');
+const modalDesc = document.getElementById('modalDesc');
+
+function openProject(key){
+  const p = projects[key];
+  if(!p) return;
+  modalImg.src = p.img;
+  modalTitle.textContent = p.title;
+  modalDesc.innerHTML = p.desc;
+  modalBG.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+function closeProject(){
+  modalBG.style.display = 'none';
+  document.body.style.overflow = '';
+}
+// Close on ESC and click outside
+window.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeProject(); });
+modalBG.addEventListener('click', (e)=>{ if(e.target === modalBG) closeProject(); });
+
+// basic swipe-to-close on touch devices
+let startY = null;
+modalBG.addEventListener('touchstart', (e)=>{ startY = e.touches[0].clientY; }, {passive:true});
+modalBG.addEventListener('touchmove', (e)=>{
+  if(startY === null) return;
+  const dy = e.touches[0].clientY - startY;
+  if(dy > 90) { closeProject(); startY = null; }
+}, {passive:true});
+
+</script>
+</body>
+</html>
